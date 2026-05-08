@@ -1,0 +1,76 @@
+Docker Practical Using Ubuntu
+
+Step 1: Pull Ubuntu Image
+
+-docker pull ubuntu
+
+Meaning:
+
+Download Ubuntu image from Docker Hub.
+
+
+
+Step 2: Check Images
+
+-docker images
+
+You will see:
+
+ubuntu latest
+
+
+
+Step 3: Create and Start Ubuntu Container
+
+-docker run --name UBUNTU -it ubuntu bash
+
+Meaning:
+
+Part	Meaning
+docker run	Create container
+--name UBUNTU	Container name
+-it	Interactive mode
+ubuntu	Ubuntu image
+bash	Open Linux terminal
+
+
+
+Step 4: Entered Container
+
+Prompt changes to:
+
+root@containerid:/#
+
+Now you are inside Ubuntu container.
+
+
+
+Step 5: Run Linux Commands
+
+Create file:
+
+-echo Hello Ubuntu > test.txt
+
+Read file:
+
+-cat test.txt
+
+Output:
+
+Hello Ubuntu
+
+Create folder:
+
+-mkdir demo
+-ls
+
+
+Step 6: Exit Container
+
+
+-exit
+
+
+Viva Answer for Ubuntu
+
+“We downloaded Ubuntu image, created Ubuntu container, entered Linux shell, and executed Linux commands inside the container.”
